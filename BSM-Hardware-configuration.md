@@ -1,5 +1,3 @@
-# BSM Configuration
-
 ## Jumpers
 
 Jumpers on BSM are used to create or break connections on the board. This allows to customize it to your needs.
