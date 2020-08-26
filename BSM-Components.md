@@ -1,5 +1,3 @@
-# BSM Configuration
-
 ## Teensy
 
 ## Power
